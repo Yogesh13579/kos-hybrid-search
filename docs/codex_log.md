@@ -7,3 +7,8 @@
 * **Target File(s)**: backend/app/ingest.py, backend/app/index.py
 * **Prompt**: Write a Python script to ingest txt files to JSONL with doc_id, title, text. Write another script to build rank-bm25 and faiss CPU vector indexes, saving metadata.
 * **Usage**: Copied scripts directly.
+
+## Commit 3: Backend API and SQLite
+* **Target File(s)**: backend/app/main.py
+* **Prompt**: Write FastAPI backend with /health, /search, and /metrics. Load bm25 and faiss indexes. Combine scores using alpha. Log queries to SQLite.
+* **Usage**: Copied directly.
