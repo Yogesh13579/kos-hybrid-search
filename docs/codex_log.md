@@ -17,3 +17,8 @@
 * **Target File(s)**: frontend/app.py
 * **Prompt**: Write a Streamlit dashboard with tabs for Search, KPIs (read SQLite logs), Evaluation placeholder, and Debug Logs. Call the FastAPI /search endpoint and display per-result score breakdown.
 * **Usage**: Copied directly.
+
+## Commit 5: Evaluation and Docs
+* **Target File(s)**: backend/app/eval.py, docs/break_fix_log.md, docs/decision_log.md, README.md
+* **Prompt**: Write an evaluation script to mock nDCG/Recall calculation and save to CSV. Write the break/fix log scenarios, decision log, and a README with quickstart instructions.
+* **Usage**: Copied directly.
