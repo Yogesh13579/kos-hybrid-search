@@ -12,3 +12,8 @@
 * **Target File(s)**: backend/app/main.py
 * **Prompt**: Write FastAPI backend with /health, /search, and /metrics. Load bm25 and faiss indexes. Combine scores using alpha. Log queries to SQLite.
 * **Usage**: Copied directly.
+
+## Commit 4: Frontend Dashboard
+* **Target File(s)**: frontend/app.py
+* **Prompt**: Write a Streamlit dashboard with tabs for Search, KPIs (read SQLite logs), Evaluation placeholder, and Debug Logs. Call the FastAPI /search endpoint and display per-result score breakdown.
+* **Usage**: Copied directly.
